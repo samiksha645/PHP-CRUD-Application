@@ -1,0 +1,271 @@
+/*  ROOT COLORS  */
+:root {
+  --primary: #AA7BBF;     
+  --primary-soft: #C3A29B; 
+  --dark: #000000;        
+  --muted: #8E8E8E;        
+  --danger: #C3A29B;       
+  --bg: #E3E3E3;           
+  --card: #F8F8F8;         
+  --gradient-bg: linear-gradient(135deg, #E3E3E3 0%, #C3A29B 100%); 
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%; 
+  background: var(--gradient-bg); 
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, sans-serif; 
+  color: var(--dark);
+  line-height: 1.6; 
+  font-size: 16px; 
+}
+
+/* Center the CRUD application */
+.container {
+  max-width: 1200px; 
+  margin: 0 auto; 
+  padding: 20px; 
+  min-height: 100vh; 
+}
+
+/*  HEADER  */
+h2 {
+  font-family: "Playfair Display", serif; 
+  font-weight: 700;
+  font-size: 2rem; 
+  letter-spacing: 0.4px;
+  color: var(--dark);
+  margin-bottom: 20px; 
+}
+
+/*  SEARCH  */
+.input-group {
+  border-radius: 32px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(170, 123, 191, 0.15);
+}
+
+.input-group-text {
+  background: var(--primary);
+  color: var(--card);
+  border: none;
+}
+
+#search {
+  border: none;
+  padding: 14px 16px;
+  font-size: 14px;
+  background: var(--card);
+}
+
+#search:focus {
+  box-shadow: none;
+  border: 1px solid var(--primary);
+}
+
+/*  ALERT MESSAGE  */
+.displaymsg {
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 14px;
+  background: var(--primary-soft);
+  color: var(--dark);
+}
+
+/*  CARDS  */
+.card {
+  border: none;
+  border-radius: 18px;
+  background: var(--card); 
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(142, 142, 142, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 22px 50px rgba(142, 142, 142, 0.15);
+}
+
+/* Card image */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  background: var(--primary-soft);
+}
+
+/* Card body */
+.card-body {
+  padding: 18px;
+}
+
+.card-title {
+  font-family: "Playfair Display", serif; 
+  font-size: 1.2rem; 
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--dark);
+}
+
+.card-text {
+  font-size: 0.9rem; 
+  color: var(--muted);
+}
+
+.card-text i {
+  color: var(--primary);
+  margin-right: 6px;
+}
+
+/*  CARD BUTTONS  */
+.card .btn {
+  font-size: 0.8rem; 
+  padding: 8px 14px; 
+  border-radius: 10px;
+  font-weight: 500;
+  transition: background-color 0.3s ease, color 0.3s ease; 
+}
+
+.btn-primary {
+  background-color: var(--primary-soft);
+  border-color: var(--primary-soft);
+  color: var(--dark);
+}
+
+.btn-primary:hover {
+  background-color: #A858c8; 
+  border-color: #A858c8;
+}
+
+.btn-success {
+  background-color: var(--primary-soft);
+  border-color: var(--primary-soft);
+  color: var(--dark);
+}
+
+.btn-success:hover {
+  background-color: #A858c8; 
+  border-color: #A858c8;
+  color: var(--card);
+}
+
+.btn-danger {
+  background-color: var(--danger);
+  border-color: var(--danger);
+  color: var(--dark);
+}
+
+.btn-danger:hover {
+  background-color: #A858c8; 
+  border-color: #A858c8;
+  color: var(--card);
+}
+
+/*  PAGINATION  */
+.pagination {
+  gap: 6px;
+}
+
+.pagination .page-link {
+  border-radius: 10px;
+  padding: 6px 16px;
+  font-size: 14px;
+  color: var(--dark);
+  background: var(--card);
+  border: 1px solid var(--muted);
+}
+
+.pagination .page-item.active .page-link {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: var(--card);
+}
+
+/* MODAL */
+.modal-content {
+  border-radius: 18px;
+  border: none;
+  background: var(--card);
+}
+
+.modal-header {
+  background: var(--dark);
+  color: var(--card);
+  border-bottom: none;
+}
+
+.modal-footer {
+  border-top: none;
+}
+
+/* PROFILE MODAL  */
+#profile {
+  text-align: center;
+  padding: 22px;
+}
+
+#profile img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--primary);
+  box-shadow: 0 10px 28px rgba(170, 123, 191, 0.35);
+  margin-bottom: 12px;
+}
+
+#profile h5 {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin-bottom: 4px;
+  color: var(--dark);
+}
+
+#profile p {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 2px;
+}
+
+/* TABLE  */
+.table {
+  background: var(--card);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.table th {
+  font-weight: 600;
+  background: var(--primary-soft);
+  color: var(--dark);
+}
+
+.table td {
+  vertical-align: middle;
+  color: var(--muted);
+}
+
+.table img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* BUTTON POLISH  */
+.btn-dark {
+  background-color: var(--dark);
+  border-radius: 12px;
+  font-weight: 500;
+  color: var(--card);
+}
